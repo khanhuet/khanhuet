@@ -1,4 +1,4 @@
-<a href="https://khanhuet.work"><img src="./banner.svg" alt="KHANHUET — Khanh, Web3 builder from Vietnam" width="100%"></a>
+<a href="https://khanhuet.work"><img src="./banner.png" alt="KHANHUET — Khanh, Web3 builder from Vietnam" width="100%"></a>
 
 <p align="center">
   <a href="https://khanhuet.work"><img src="https://img.shields.io/badge/khanhuet.work-C6FF3D?style=for-the-badge&logo=googlechrome&logoColor=0A0C0F" alt="Website"></a>
